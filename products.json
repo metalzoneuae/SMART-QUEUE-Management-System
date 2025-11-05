@@ -1,0 +1,171 @@
+[
+  {
+    "id": "ecq-td02",
+    "name": "ECQ-TD02",
+    "short": "2-digit 7-segment plug-and-play queue display for single counter (00-99).",
+    "features": [
+      "4\" Seven-segment LED digits",
+      "3-button operation",
+      "Plug & ready to use",
+      "Wall/ceiling mounting",
+      "Integrated chime"
+    ],
+    "specs": {
+      "Display": "4\" Seven segment",
+      "Power": "12 V DC",
+      "Material": "Aluminium casing",
+      "Dimensions": "26 x 14.2 x 3.4 cm",
+      "Accessories": "3-button keypad, 16-key remote, DC adaptor"
+    }
+  },
+  {
+    "id": "ecq-td03",
+    "name": "ECQ-TD03",
+    "short": "3-digit 7-segment plug-and-play queue display for single counter (000-999).",
+    "features": [
+      "4\" Seven-segment LED digits",
+      "3-button operation",
+      "Plug & ready to use",
+      "Wall/ceiling mounting",
+      "Integrated chime"
+    ],
+    "specs": {
+      "Display": "4\" Seven segment (3-digit)",
+      "Power": "12 V DC",
+      "Material": "Aluminium casing",
+      "Dimensions": "36 x 14.2 x 3.4 cm",
+      "Accessories": "3-button keypad, 16-key remote, DC adaptor"
+    }
+  },
+  {
+    "id": "ecq-dm03",
+    "name": "ECQ-DM03",
+    "short": "Dot-matrix 3-digit display (alpha-numeric) used as single counter or slave display.",
+    "features": [
+      "Alpha-numeric digits",
+      "RS-485 support",
+      "Plug & ready to use",
+      "Wall/ceiling mounting",
+      "Integrated chime"
+    ],
+    "specs": {
+      "Display": "Dot-matrix (0-999 tokens)",
+      "Power": "12 V DC",
+      "Material": "Aluminium casing",
+      "Dimensions": "33 x 14.2 x 3.4 cm",
+      "Accessories": "16-key remote, 3-button keypad, DC adaptor"
+    }
+  },
+  {
+    "id": "ecq-dm05",
+    "name": "ECQ-DM05",
+    "short": "Dot-matrix 4-digit master display supporting token + counter (0-9999, counters 01-99).",
+    "features": [
+      "Master display",
+      "Alpha-numeric digits",
+      "Multiple call feature",
+      "Easy-to-read interface with arrow",
+      "Integrated chime"
+    ],
+    "specs": {
+      "Display": "4-digit dot-matrix (0-9999)",
+      "Power": "12 V DC",
+      "Material": "Aluminium casing",
+      "Dimensions": "36 x 14.2 x 3.4 cm",
+      "Accessories": "16-key remote, virtual keypad, DC adaptor"
+    }
+  },
+  {
+    "id": "ecq-di",
+    "name": "ECQ-DI",
+    "short": "Stand-alone multi-counter display interface for HDMI/LCD outputs, USB keypad support.",
+    "features": [
+      "Plug & play interface",
+      "Works with ECQ-PB02, ECQ-KB100 or virtual keypad",
+      "Uses HDMI to drive displays",
+      "Simple PC-run program"
+    ],
+    "specs": {
+      "Usage": "Interface for LED/LCD via HDMI",
+      "Support": "ECQ-KB100, ECQ-PB02, virtual keypad",
+      "Customization": "Non-customizable standard interface"
+    }
+  },
+  {
+    "id": "ecq-tp800d",
+    "name": "ECQ-TP800D",
+    "short": "15.1\" touch-screen ticket dispenser kiosk with thermal printer and multi-language support.",
+    "features": [
+      "15.1\" acoustic wave touch-screen",
+      "Thermal printer built-in",
+      "Multi-language (English, Arabic, Spanish)",
+      "Wired/wireless variants",
+      "Inbuilt server OS"
+    ],
+    "specs": {
+      "Display": "15.1\" touch LCD",
+      "Power": "110-240V AC",
+      "Printer": "Thermal printer built-in",
+      "Dimensions": "147 x 46 x 35 cm"
+    }
+  },
+  {
+    "id": "ecq-kb100",
+    "name": "ECQ-KB100",
+    "short": "20-digit alpha-numeric keypad for calling/configuration, compatible with ECQ displays.",
+    "features": [
+      "20-digit keypad (4 alphabets)",
+      "Works over RS-485 or DC power supply",
+      "Supports all ECQ display models"
+    ],
+    "specs": {
+      "Keypad": "20 digits + 4 alphabets",
+      "Power": "From RS-485/DC supply",
+      "Material": "Hard-shell plastic casing",
+      "Dimensions": "15 x 9.5 x 3 cm"
+    }
+  },
+  {
+    "id": "ecq-pb01",
+    "name": "ECQ-PB01",
+    "short": "3-button keypad for stand-alone units (simple next/prev/reset operations).",
+    "features": [
+      "3-button control",
+      "Wired 4-wire connection for stand-alone units",
+      "Compatible with TD02/TD03"
+    ],
+    "specs": {
+      "Buttons": "3",
+      "Connection": "4-wire",
+      "Compatibility": "ECQ-TD02, ECQ-TD03"
+    }
+  },
+  {
+    "id": "ecq-pb02",
+    "name": "ECQ-PB02",
+    "short": "3-button keypad for integrated units over RS-485 (supports multiple counters).",
+    "features": [
+      "3-button control",
+      "RS-485 connection",
+      "Designed for integrated systems"
+    ],
+    "specs": {
+      "Buttons": "3",
+      "Connection": "RS-485",
+      "Compatibility": "DM03, DM05, DI, TP800D"
+    }
+  },
+  {
+    "id": "ecq-sense",
+    "name": "ECQSense (Custom Software)",
+    "short": "Customizable smart queue-management software for enterprise & SMEs; tailor-made integrations.",
+    "features": [
+      "Custom solutions",
+      "Multiple service support",
+      "Enterprise integration (hospitals, government, banks, retail)"
+    ],
+    "specs": {
+      "Use cases": "Government, Banking, Healthcare, Education, Logistics, Retail, Telecom, Travel, Automobile"
+    }
+  }
+]
